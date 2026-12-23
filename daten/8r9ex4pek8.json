@@ -1,0 +1,16 @@
+{
+  "stand": "2026-12-22",
+  "schritte": [
+    { "name": "Onboarding", "status": "erledigt" },
+    { "name": "Unterlagen vollständig", "status": "erledigt" },
+    { "name": "Kick-off Session", "status": "erledigt" },
+    { "name": "Moodboard", "status": "erledigt" },
+    { "name": "Raumplanung & Möbelstellplan", "status": "erledigt" },
+    { "name": "Farb- & Materialkonzept", "status": "erledigt" },
+    { "name": "Renderings", "status": "erledigt" },
+    { "name": "Konzept freigegeben", "status": "erledigt" },
+    { "name": "Einkaufsliste", "status": "erledigt" },
+    { "name": "Styling Session: Tag vor Ort in Zug", "status": "naechstes" },
+    { "name": "Abschluss", "status": "offen" }
+  ]
+}
